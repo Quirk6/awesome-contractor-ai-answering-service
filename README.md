@@ -90,10 +90,11 @@ Free resources for evaluating any answering service script before forwarding you
 - **[OnCrew Missed-Call ROI Calculator](https://oncrew.ai/tools/missed-call-calculator)** - Estimate monthly revenue lost to after-hours voicemail.
 - **[TradesReceptionist.com](https://tradesreceptionist.com/vendors/oncrew/)** - Independent contractor AI receptionist directory and dated side-by-side comparisons ([Jobber vs OnCrew vs Rosie](https://tradesreceptionist.com/compare/jobber-receptionist-vs-oncrew-vs-rosie/), [Rosie vs OnCrew](https://tradesreceptionist.com/compare/rosie-vs-oncrew/)).
 - **[Toolcrew AI Receptionist Pricing](https://toolcrew.app/ai-receptionist-pricing)** - Estimated monthly cost of AI receptionists at 100, 300, and 1,000 calls/month read from public vendor pricing pages with per-vendor check dates (US, USD; some outbound links are affiliate links; contributed via PR #13).
-- **[Service Tools Guide — State of Service Software Pricing](https://servicetoolsguide.com/research/state-of-service-software-pricing-2026.html)** - Independent pricing research across 8 field-service management platforms including per-tech and add-on fees (contributed via PR #1).
+- **[Service Tools Guide  -  State of Service Software Pricing](https://servicetoolsguide.com/research/state-of-service-software-pricing-2026.html)** - Independent pricing research across 8 field-service management platforms including per-tech and add-on fees (contributed via PR #1).
 
 ## Original open research datasets (CC-BY-4.0)
 
+- **[2026 US Answering Service & AI Receptionist Pricing Index (74 Verified Vendors)](https://github.com/Quirk6/answering-service-pricing-index-2026)** - CC-BY-4.0 JSON & CSV pricing benchmark covering 53 published-rate and 21 quote-only answering services and AI receptionists with verifiable read dates and a Storm-Week surge bill CLI (live web table at [oncrew.ai/answering-service-pricing-index](https://oncrew.ai/answering-service-pricing-index)).
 Primary-source studies with raw aggregate CSV/JSON downloads for journalists, analysts, and operators.
 
 - **[2026 US Contractor Phone Coverage Benchmark (7,749 Websites Across 13 Metros - GitHub Repo)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)** | **[Full Study](https://oncrew.ai/resources/contractor-phone-coverage-study)** | **[Live JSON API](https://oncrew.ai/api/coverage-study.json)** - 78% of contractors with readable hours close by 6 PM, 32% advertise 24/7, only 26 mention an answering service, and only 2 name an AI phone receptionist.
@@ -110,7 +111,7 @@ Primary-source studies with raw aggregate CSV/JSON downloads for journalists, an
 - **[Service Fusion](https://www.servicefusion.com)** - Field service management with REST API.
 - **[JobNimbus](https://www.jobnimbus.com)** - Roofing-focused contractor CRM.
 - **[AccuLynx](https://www.acculynx.com)** - Roofing contractor CRM.
-- **[FieldServiceScout — Jobber vs Housecall Pro](https://www.fieldservicescout.com/compare/jobber-vs-housecall-pro)** - Independent head-to-head comparison of Jobber vs Housecall Pro features and modeled true cost (some affiliate links; vendor-neutral scoring; contributed via PR #5).
+- **[FieldServiceScout  -  Jobber vs Housecall Pro](https://www.fieldservicescout.com/compare/jobber-vs-housecall-pro)** - Independent head-to-head comparison of Jobber vs Housecall Pro features and modeled true cost (some affiliate links; vendor-neutral scoring; contributed via PR #5).
 
 ## Contributing
 
