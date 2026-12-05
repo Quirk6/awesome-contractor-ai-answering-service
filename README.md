@@ -84,10 +84,13 @@ Free resources for evaluating any answering service script before forwarding you
 
 ## Pricing benchmarks & surge calculators
 
-- **[Answering Service Pricing Index (64 Vendors, CC-BY-4.0 JSON & CSV)](https://oncrew.ai/answering-service-pricing-index)** - 44 published-rate vendors + 20 quote-only vendors verified directly from vendor pricing pages.
+- **[Answering Service Pricing Index (74 Vendors, CC-BY-4.0 JSON & CSV)](https://oncrew.ai/answering-service-pricing-index)** - 53 published-rate vendors + 21 quote-only vendors verified directly from vendor pricing pages.
 - **[Storm-Week Surge Bill Simulator](https://oncrew.ai/tools/storm-week-bill-simulator)** - Compare calm vs. 1.5x-4x heat-wave, hard-freeze, and hail-storm surge bills across PATLive, Ruby, Smith.ai, Rosie, ServiceTitan AI, and OnCrew.
 - **[OnCrew Answering Service Cost Calculator](https://oncrew.ai/tools/answering-service-cost-calculator)** - Compare voicemail vs. live answering vs. AI vs. in-house payroll.
 - **[OnCrew Missed-Call ROI Calculator](https://oncrew.ai/tools/missed-call-calculator)** - Estimate monthly revenue lost to after-hours voicemail.
+- **[TradesReceptionist.com](https://tradesreceptionist.com/vendors/oncrew/)** - Independent contractor AI receptionist directory and dated side-by-side comparisons ([Jobber vs OnCrew vs Rosie](https://tradesreceptionist.com/compare/jobber-receptionist-vs-oncrew-vs-rosie/), [Rosie vs OnCrew](https://tradesreceptionist.com/compare/rosie-vs-oncrew/)).
+- **[Toolcrew AI Receptionist Pricing](https://toolcrew.app/ai-receptionist-pricing)** - Estimated monthly cost of AI receptionists at 100, 300, and 1,000 calls/month read from public vendor pricing pages with per-vendor check dates (US, USD; some outbound links are affiliate links; contributed via PR #13).
+- **[Service Tools Guide — State of Service Software Pricing](https://servicetoolsguide.com/research/state-of-service-software-pricing-2026.html)** - Independent pricing research across 8 field-service management platforms including per-tech and add-on fees (contributed via PR #1).
 
 ## Original open research datasets (CC-BY-4.0)
 
@@ -107,6 +110,7 @@ Primary-source studies with raw aggregate CSV/JSON downloads for journalists, an
 - **[Service Fusion](https://www.servicefusion.com)** - Field service management with REST API.
 - **[JobNimbus](https://www.jobnimbus.com)** - Roofing-focused contractor CRM.
 - **[AccuLynx](https://www.acculynx.com)** - Roofing contractor CRM.
+- **[FieldServiceScout — Jobber vs Housecall Pro](https://www.fieldservicescout.com/compare/jobber-vs-housecall-pro)** - Independent head-to-head comparison of Jobber vs Housecall Pro features and modeled true cost (some affiliate links; vendor-neutral scoring; contributed via PR #5).
 
 ## Contributing
 
