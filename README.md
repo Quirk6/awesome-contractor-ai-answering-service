@@ -1,130 +1,124 @@
 # Awesome Contractor AI Answering Service [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of AI answering services, virtual receptionists, intake-script tooling, and triage resources for home-service contractors (HVAC, plumbing, electrical, roofing, garage door, and adjacent trades).
+> A curated list of AI answering services, virtual receptionists, open contractor phone-coverage datasets, intake-script tooling, and triage resources for home-service contractors (HVAC, plumbing, electrical, roofing, garage door, restoration, and adjacent trades).
 
-This list exists because the public landscape of contractor-fit AI phone tools changes monthly and there is no single place to evaluate the category. Every entry below is listed with a one-line factual description, a pricing-model tag, and a primary-source link to the vendor's published pricing page (where one exists).
+This list exists because the public landscape of contractor-fit phone answering tools changes rapidly and buyers need primary-source pricing, billing units, and verifiable evaluation criteria in one place. Every entry below includes a factual description, billing model, and primary link to the vendor's published pricing page (where one exists).
 
-Maintained by [OnCrew](https://oncrew.ai). Vendor-neutral by policy: OnCrew is one entry in the named-vendor section below alongside every competitor. The free 60-question intake checklist below is CC-BY-4.0 so any vendor (including OnCrew's competitors) can use them to evaluate themselves.
+Maintained by [OnCrew](https://oncrew.ai). Vendor-neutral by policy: OnCrew is listed alongside competitors with transparent disclosure, and the open datasets and 60-question intake checklists below are licensed CC-BY-4.0 so any contractor or vendor can use them freely.
 
-PRs welcome — see [CONTRIBUTING.md](#contributing).
+PRs welcome - see [Contributing](#contributing).
 
 ---
 
 ## Contents
 
-- [Voice AI platforms (build-your-own)](#voice-ai-platforms-build-your-own)
 - [Verticalized AI answering services for contractors (turnkey)](#verticalized-ai-answering-services-for-contractors-turnkey)
 - [Generalist AI receptionists (configurable)](#generalist-ai-receptionists-configurable)
-- [Live human answering services (warm transfer)](#live-human-answering-services-warm-transfer)
+- [Field-service software built-in AI receptionists](#field-service-software-built-in-ai-receptionists)
+- [Live human answering services](#live-human-answering-services)
 - [Missed-call text-back tools (asynchronous)](#missed-call-text-back-tools-asynchronous)
-- [Triage script + intake question resources](#triage-script--intake-question-resources)
-- [Pricing comparison resources](#pricing-comparison-resources)
+- [Triage script + intake question resources (CC-BY-4.0)](#triage-script--intake-question-resources-cc-by-40)
+- [Pricing benchmarks & surge calculators](#pricing-benchmarks--surge-calculators)
+- [Original open research datasets (CC-BY-4.0)](#original-open-research-datasets-cc-by-40)
 - [Field service software with phone integration](#field-service-software-with-phone-integration)
-- [Open-source voice agent frameworks](#open-source-voice-agent-frameworks)
-- [Original research + cite-able reports](#original-research--cite-able-reports)
 - [Contributing](#contributing)
 
 ---
 
-## Voice AI platforms (build-your-own)
-
-Platforms developers build voice agents on. Contractors typically don't deploy these directly; they're listed here for the engineers who do.
-
-- **[Retell AI](https://www.retellai.com/)** — Developer-friendly voice agent platform. Drag-and-drop builder, Twilio integration, multilingual, real-time workflows.
-- **[Vapi](https://vapi.ai/)** — Provider-agnostic voice AI orchestration. ~$0.05/min. 14+ provider backends.
-- **[ElevenLabs Conversational AI](https://elevenlabs.io/)** — Voice agent platform with the strongest TTS quality in the category. Sub-100ms latency.
-- **[LiveKit Agents](https://github.com/livekit/agents)** — Open-source real-time voice agent framework with WebRTC. Plugin architecture, MCP support.
-- **[Bland AI](https://www.bland.ai/)** — Outbound voice agent platform; purpose-built for sales campaigns.
-
 ## Verticalized AI answering services for contractors (turnkey)
 
-Finished products built FOR contractors with trade-specific intake configured during onboarding. Listed alphabetically.
+Finished products built specifically for home-service trades with trade-specific emergency intake configured out of the box. Listed alphabetically.
 
-- **[OnCrew](https://oncrew.ai)** (Starter $49/mo with 150 minutes, Pro $149/mo with 200 minutes, Multi-Truck $349/mo with 500 minutes of answered calls; per-minute overage past them, $0.49/min on Starter and $0.99/min on Pro and Multi-Truck; 14-day free trial) — Contractor-specific AI answering for HVAC / plumbing / electrical / roofing / garage-door / appliance-repair / locksmith / pest-control / landscaping / painting / flooring / handyman / fire-restoration. Calls are answered by OnCrew's own voice agent, which OnCrew builds and maintains, on phone numbers OnCrew provides; you keep your number and forward the calls you miss, or every call. Trade-specific safety branches; urgent calls text the owner's alert phone (and on-call crew once crew texts are switched on), and every real call is emailed with the summary and a link to the recording. Books the job on the owner's Google Calendar when booking is connected and switched on, otherwise takes the request. Demo line: (213) 319-5075. [Pricing source-of-truth](https://oncrew.ai/pricing). [Free 60-question intake checklist](https://gist.github.com/Quirk6/51a50231fa6ce625a997af2ebf5e006b). _Maintainer of this list — own bias._
-
-Send a PR adding any other genuinely-verticalized contractor product. The bar: configured per-trade intake out of the box, not "you write your own script."
+- **[Avoca AI](https://www.avoca.ai)** (Quote-only; enterprise focus) - AI call handling and CSR coaching built primarily for larger multi-CSR ServiceTitan home-service operators.
+- **[OnCrew](https://oncrew.ai)** (Published V5 plans, verified Dec 2026: Starter $49/mo with 250 included minutes [$0.49/extra min, 1 number], Pro $149/mo with 1,000 included minutes [$0.39/extra min, 2 numbers], Business $349/mo with 2,500 included minutes [$0.29/extra min, 5 numbers]; 14-day free trial with no credit card required; first overage month covered + automatic next-tier monthly bill cap) - 24/7 AI phone receptionist for HVAC, plumbing, electrical, roofing, restoration, garage door, locksmith, appliance repair, pest control, and adjacent trades. Keep your existing number via conditional call forwarding; 14 built-in trade emergency safety profiles; live urgent call transfer; instant SMS/email summaries with recordings and transcripts; bilingual EN/ES voice + 2-way SMS/web chat; native Google Calendar, Microsoft Outlook / 365 Calendar, Housecall Pro (MAX), Workiz (Ultimate), FieldEdge, and Service Fusion integrations plus Zapier/webhooks for Jobber and ServiceTitan. Live demo line: (213) 319-5075. [Pricing](https://oncrew.ai/pricing) | [Press & open data](https://oncrew.ai/press). _Maintainer of this list - own bias disclosed._
+- **[Sameday AI](https://www.gosameday.com)** (Verified Dec 4, 2026: Launch from $449/mo for 500 min; Scale from $789/mo for 1,000 min; $1,625/mo at 2,500 min slider) - AI phone answering and booking for home-service trades, focused on larger ServiceTitan/HCP/Jobber shops.
+- **[ServiceAgent](https://www.serviceagent.ai/pricing)** (Verified Dec 4, 2026: Launch $0/mo, Core $49/mo for 2,000 credits [~133 AI receptionist min at 15 credits/min], Growth $119/mo, Franchise $349/mo) - CRM and automation suite with credit-metered AI voice receptionist.
 
 ## Generalist AI receptionists (configurable)
 
-AI receptionists where the contractor writes the trade-specific intake script themselves.
+AI receptionists designed across general small businesses where contractors configure trade-specific scripts themselves.
 
-- **[Goodcall](https://goodcall.com)** ($79/mo, $0.50 per extra customer over 100) — Conversational AI receptionist. No trade configuration out of the box.
-- **[Rosie](https://heyrosie.com)** ($49/mo, no per-call overage) — Generalist AI receptionist with industry-page positioning.
-- **[Dialzara](https://dialzara.com)** ($29/mo, usage-based overage) — Low-entry AI receptionist; bring-your-own-script.
-- **[My AI Front Desk](https://myaifrontdesk.com)** ($65/mo, no overage) — AI receptionist with appointment booking.
-- **[Synthflow](https://synthflow.ai)** — No-code voice agent builder, 200+ integrations. Configure-your-own for contractors.
-- **[Smith.ai AI tier](https://smith.ai)** — AI receptionist tier from a live-receptionist parent brand. Confirm current AI vs human setup path on quote.
+- **[Dialzara](https://dialzara.com/pricing)** (Verified Nov 15, 2026: Business Lite $29/mo for 60 min [$0.48/extra min], Pro $99/mo for 220 min, Plus $199/mo for 500 min, Elite $349/mo for 1,000 min) - Generalist AI answering service; bring-your-own script.
+- **[Goodcall](https://www.goodcall.com/pricing)** (Verified Nov 15, 2026: Starter $79/mo for 100 unique customers, Growth $129/mo for 500, Scale $299/mo for 2,000) - Conversational AI receptionist metered by unique callers per month.
+- **[My AI Front Desk](https://www.myaifrontdesk.com/pricing)** (Verified Nov 15, 2026: Business-in-a-Box $99/mo or $79/mo annual for 200 voice min, $0.25/extra min from overage credits; 7-day trial) - Generalist SMB AI receptionist with web chat and SMS.
+- **[Rosie](https://heyrosie.com)** (Verified Dec 1, 2026: Professional $49/mo for 250 min, Scale $149/mo for 1,000 min, Growth $299/mo for 2,000 min; exceeding included minutes moves your plan up to the next tier) - Generalist SMB AI receptionist.
+- **[Smith.ai AI Receptionist](https://smith.ai/pricing)** (Verified Dec 4, 2026: Basic $50/mo for 25 calls, $3.00/extra call; discontinued $0 Free tier) - Per-call AI receptionist tier from live-receptionist brand Smith.ai.
+- **[Upfirst](https://upfirst.ai/pricing)** (Verified Dec 1, 2026: Starter $24.95/mo for 30 calls [$1.50/extra], Premium $59.95/mo for 90 calls, Pro $159.95/mo for 300 calls, Scale $299/mo for 600 calls) - Per-call generalist AI receptionist with 14-day free trial.
 
-## Live human answering services (warm transfer)
+## Field-service software built-in AI receptionists
 
-Live operators following your script. Per-minute or per-call billing; warm transfers; no out-of-the-box trade-specific intake.
+- **[Housecall Pro CSR AI](https://www.housecallpro.com)** (Quote-only add-on on top of Housecall Pro subscription) - Built-in AI call handling for Housecall Pro subscribers.
+- **[Jobber Receptionist](https://www.getjobber.com)** (Verified Oct-Dec 2026: $99/mo add-on for 100 call/text conversations [$0.79/extra] on top of Jobber plan, or included in $499/mo Plus plan) - Built-in AI call and text handling inside Jobber.
+- **[ServiceTitan AI Virtual Agent](https://www.servicetitan.com)** (Usage-based starting at $2.75/call per ServiceTitan Jan 2026 podcast, on top of quote-only ServiceTitan subscription) - Native ServiceTitan AI call booking.
 
-- **[Smith.ai](https://smith.ai/pricing)** — Starter $293/mo (30 calls), Basic $765/mo (200 calls), $11.50–$15 per extra call. Live human receptionists.
-- **[Ruby Receptionists](https://ruby.com/pricing)** — $319/mo (50 calls) baseline, $599/mo (200 calls). Per-minute overages + holiday surcharges. Live human.
-- **[Nexa](https://www.nexa.com)** — $239+/mo. Per-minute overages. Live human, industry-page positioning.
-- **[AnswerConnect](https://www.answerconnect.com)** — $325+/mo. Per-minute overages.
-- **[PATLive](https://patlive.com)** — $235+/mo for 75 minutes. Per-minute billing.
-- **[AnswerForce](https://answerforce.com)** — Per-minute billing.
-- **[MAP Communications](https://mapcommunications.com)** — $49+/mo for 0 included minutes; per-minute billing.
-- **[Abby Connect](https://abbyconnect.com)** — Live virtual receptionist with phone + chat.
-- **[Davinci Virtual](https://davincivirtual.com)** — Live virtual receptionist + mailing address services.
-- **[Answernet](https://www.answernet.com)** — Contact-center-scale answering.
-- **[VoiceNation](https://www.voicenation.com)** — Live answering with industry-page positioning.
+## Live human answering services
+
+Live operators following a custom script. Typically billed per minute or per call.
+
+- **[Abby Connect](https://www.abby.com)** - Live virtual receptionists with phone and chat.
+- **[AnswerConnect](https://www.answerconnect.com)** (Quote-only) - 24/7 live answering service, per-minute billing.
+- **[AnswerForce](https://www.answerforce.com)** (Quote-only) - 24/7 live answering for home services, per-minute billing.
+- **[MAP Communications](https://www.mapcommunications.com)** - Live answering with pay-as-you-go and minute bundles.
+- **[Nexa](https://www.nexa.com/pricing)** (Quote-only; 100 / 300 / 500 voice-minute tiers without published dollars) - Live receptionists for home services and other verticals.
+- **[PATLive](https://www.patlive.com/pricing/)** (Verified Oct 16, 2026: $49/mo pay-as-you-go with 0 included min [$2.99/min], $99/mo for 50 min [$2.29/extra], $349/mo for 200 min [$1.99/extra], $1,499/mo for 1,000 min [$1.69/extra]) - US-based live receptionists.
+- **[Ruby Receptionists](https://www.ruby.com/plans-and-pricing/)** (Verified Nov 15, 2026: $250/mo for 50 min, $395/mo for 100 min, $720/mo for 200 min, $1,725/mo for 500 min; overage rate not published on plans page) - Live human virtual receptionists.
+- **[Smith.ai Virtual Receptionists](https://smith.ai/pricing)** (Verified Dec 4, 2026: Starter $300/mo for 30 calls [$11.50/extra], Basic $810/mo for 90 calls [$10.50/extra], Pro $2,100/mo for 300 calls [$8.50/extra]; booking +$1.50/call, SMS/Slack +$0.50/call) - Live human receptionists billed per call.
+- **[VoiceNation](https://www.voicenation.com)** - Live answering with bundled minute plans.
 
 ## Missed-call text-back tools (asynchronous)
 
-When a call goes unanswered, these tools send an automatic SMS reply. Not the same as live AI pickup.
+When a call goes unanswered, these tools send an automatic SMS reply rather than answering the voice call live.
 
-- **[LeadTruffle](https://www.leadtruffle.co)** — Missed-call text-back for contractors with AI lead qualification.
-- **[Numa](https://numa.com)** — AI texting (not voice).
+- **[LeadTruffle](https://www.leadtruffle.co)** - Missed-call text-back and AI SMS lead qualification for contractors.
+- **[Numa](https://www.numa.com)** - AI business texting for missed calls.
 
-## Triage script + intake question resources
+## Triage script + intake question resources (CC-BY-4.0)
 
-Free resources for evaluating any answering service script. CC-BY or equivalent licenses.
+Free resources for evaluating any answering service script before forwarding your business line.
 
-- **[OnCrew 60-question intake checklist](https://gist.github.com/Quirk6/51a50231fa6ce625a997af2ebf5e006b)** — Six trades × 8-10 trade-specific intake questions each, safety-branch flags, per-trade escalation rule. Free, as a public GitHub gist.
+- **[OnCrew 60-Question Triage Script Generator & Open JSON API](https://oncrew.ai/tools/contractor-triage-script-generator)** (`GET https://oncrew.ai/api/triage-scripts`) - Build and download custom `.txt` or `.md` scripts across 6 core trades with safety-first ordering.
+- **[Contractor AI Intake Script Templates (GitHub YAML Repo)](https://github.com/Quirk6/contractor-ai-intake-templates)** - Open CC-BY-4.0 YAML templates for HVAC, plumbing, electrical, and roofing emergency intake.
+- **[OnCrew 60-Question Intake Checklist Gist](https://gist.github.com/Quirk6/51a50231fa6ce625a997af2ebf5e006b)** - Quick copy-paste checklist with safety-branch flags and per-trade escalation rules.
+- **[5-Test Answering Service Scorecard](https://oncrew.ai/tools/answering-service-scorecard)** - Interactive rubric to mystery-shop and grade any human or AI answering service before switching.
+- **[US Carrier Call-Forwarding Codes (GitHub JSON Repo)](https://github.com/Quirk6/us-call-forwarding-codes)** & **[Interactive Call Forwarding Wizard](https://oncrew.ai/tools/call-forwarding-wizard)** - Verified no-answer and busy forwarding codes across major US wireless, landline, and VoIP carriers.
 
-## Pricing comparison resources
+## Pricing benchmarks & surge calculators
 
-- **[OnCrew Answering Service Cost Calculator](https://oncrew.ai/tools/answering-service-cost-calculator)** — Interactive cost comparison: voicemail vs live answering vs AI vs in-house.
-- **[OnCrew Missed-Call ROI Calculator](https://oncrew.ai/tools/missed-call-calculator)** — Estimate revenue at risk from after-hours voicemail.
+- **[Answering Service Pricing Index (64 Vendors, CC-BY-4.0 JSON & CSV)](https://oncrew.ai/answering-service-pricing-index)** - 44 published-rate vendors + 20 quote-only vendors verified directly from vendor pricing pages.
+- **[Storm-Week Surge Bill Simulator](https://oncrew.ai/tools/storm-week-bill-simulator)** - Compare calm vs. 1.5x-4x heat-wave, hard-freeze, and hail-storm surge bills across PATLive, Ruby, Smith.ai, Rosie, ServiceTitan AI, and OnCrew.
+- **[OnCrew Answering Service Cost Calculator](https://oncrew.ai/tools/answering-service-cost-calculator)** - Compare voicemail vs. live answering vs. AI vs. in-house payroll.
+- **[OnCrew Missed-Call ROI Calculator](https://oncrew.ai/tools/missed-call-calculator)** - Estimate monthly revenue lost to after-hours voicemail.
+
+## Original open research datasets (CC-BY-4.0)
+
+Primary-source studies with raw aggregate CSV/JSON downloads for journalists, analysts, and operators.
+
+- **[2026 US Contractor Phone Coverage Benchmark (7,749 Websites Across 13 Metros - GitHub Repo)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)** | **[Full Study](https://oncrew.ai/resources/contractor-phone-coverage-study)** | **[Live JSON API](https://oncrew.ai/api/coverage-study.json)** - 78% of contractors with readable hours close by 6 PM, 32% advertise 24/7, only 26 mention an answering service, and only 2 name an AI phone receptionist.
+- **[2026 Small-Business Call Timing Study (2,067 Live Calls)](https://oncrew.ai/resources/small-business-calls-2026)** - 54% of answered emergencies (98 of 181) landed outside weekday 8 AM to 6 PM hours; emergency share jumped >3x after hours (5.8% -> 20.6%); 20% robocalls.
+- **[Best AI Answering Services for Contractors (2026 Guide)](https://oncrew.ai/blog/best-ai-answering-services-contractors-2026)** - Trade-focused buyer comparison.
 
 ## Field service software with phone integration
 
-Contractor CRMs that integrate with answering services or include phone-handling features.
-
-- **[ServiceTitan](https://www.servicetitan.com)** — Enterprise field service management. Phone module available.
-- **[Housecall Pro](https://housecallpro.com)** — Home service management with phone + dispatching.
-- **[Jobber](https://getjobber.com)** — Field service management; integrates with most answering services via webhook.
-- **[Field Edge](https://fieldedge.com)** — HVAC + plumbing + electrical service software.
-- **[JobNimbus](https://www.jobnimbus.com)** — Roofing-heavy contractor CRM.
-- **[BuilderTrend](https://buildertrend.com)** — Construction project management.
-- **[AccuLynx](https://www.acculynx.com)** — Roofing contractor CRM.
-- **[mHelpDesk](https://www.mhelpdesk.com)** — Field service management.
-
-## Open-source voice agent frameworks
-
-- **[LiveKit Agents](https://github.com/livekit/agents)** — Real-time voice agents with WebRTC.
-- **[Pipecat](https://github.com/pipecat-ai/pipecat)** — Real-time AI conversation framework (audio + video).
-
-## Original research + cite-able reports
-
-Authority pieces journalists and contractor-blog roundup writers can cite. Vendor-neutral analysis (or self-disclosed analysis with primary sources).
-
-- **[OnCrew "Best AI Answering Services for Contractors in 2026"](https://oncrew.ai/blog/best-ai-answering-services-contractors-2026)** — 10-vendor head-to-head with a shop-profile decision aid.
+- **[ServiceTitan](https://www.servicetitan.com)** - Enterprise field service management.
+- **[Housecall Pro](https://www.housecallpro.com)** - Home-service FSM (API available on MAX plan).
+- **[Jobber](https://www.getjobber.com)** - Field service management with Zapier/webhook support and paid Receptionist add-on.
+- **[Workiz](https://www.workiz.com)** - Field service management for home-service pros.
+- **[FieldEdge](https://www.fieldedge.com)** - HVAC, plumbing, and electrical service software with REST API.
+- **[Service Fusion](https://www.servicefusion.com)** - Field service management with REST API.
+- **[JobNimbus](https://www.jobnimbus.com)** - Roofing-focused contractor CRM.
+- **[AccuLynx](https://www.acculynx.com)** - Roofing contractor CRM.
 
 ## Contributing
 
 PRs and issues welcome. Bar for inclusion:
 
-1. The product or resource is genuinely useful to a contractor evaluating an answering service.
-2. Pricing claims cite a publicly-listed pricing page.
-3. No marketing language; one-line factual description.
-4. Verticalized products go under "Verticalized AI answering services for contractors"; generalists go under "Generalist AI receptionists"; live human services go under "Live human answering services."
-5. Self-promotion is allowed but must be disclosed (the OnCrew entries above are disclosed).
+1. The product or resource is genuinely useful to a contractor evaluating phone coverage or answering services.
+2. Pricing claims cite a live, verifiable public pricing page with verification date.
+3. No marketing fluff; one-line factual description.
+4. Self-promotion is allowed only when disclosed transparently.
 
 Open an issue or PR. License: [MIT](LICENSE).
 
 ---
 
-_Maintained by [OnCrew](https://oncrew.ai) · Contractor AI answering for HVAC, plumbing, electrical, roofing, and adjacent trades · [Free intake checklist](https://gist.github.com/Quirk6/51a50231fa6ce625a997af2ebf5e006b)_
+_Maintained by [OnCrew](https://oncrew.ai) | Last verified: December 5, 2026 | [Press & Open Data Hub](https://oncrew.ai/press) | Live demo line: (213) 319-5075_
