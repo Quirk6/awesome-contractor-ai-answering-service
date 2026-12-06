@@ -1,10 +1,10 @@
 # Awesome Contractor AI Answering Service [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of AI answering services, virtual receptionists, open contractor phone-coverage datasets, intake-script tooling, and triage resources for home-service contractors (HVAC, plumbing, electrical, roofing, garage door, restoration, and adjacent trades).
+> A curated list of AI receptionists, answering services, open contractor phone-coverage datasets, intake-script tooling, and triage resources for home-service contractors (HVAC, plumbing, electrical, roofing, garage door, restoration, and adjacent trades).
 
-This list exists because the public landscape of contractor-fit phone answering tools changes rapidly and buyers need primary-source pricing, billing units, and verifiable evaluation criteria in one place. Every entry below includes a factual description, billing model, and primary link to the vendor's published pricing page (where one exists).
+This list exists because contractor phone-answering tools and pricing change frequently, and buyers need primary-source pricing, billing units, and verifiable evaluation criteria in one place. Every entry below includes a factual description, billing model, and primary link to the vendor's published pricing page (where one exists).
 
-Maintained by [OnCrew](https://oncrew.ai). Vendor-neutral by policy: OnCrew is listed alongside competitors with transparent disclosure, and the open datasets and 60-question intake checklists below are licensed CC-BY-4.0 so any contractor or vendor can use them freely.
+Maintained by [OnCrew](https://oncrew.ai), a 24/7 AI receptionist for home-service contractors. Vendor-neutral by policy: OnCrew is listed alongside competitors with transparent disclosure, and the open datasets and 60-question intake checklists below are licensed CC-BY-4.0 so any contractor or vendor can use them freely.
 
 PRs welcome - see [Contributing](#contributing).
 
@@ -92,13 +92,13 @@ Free resources for evaluating any answering service script before forwarding you
 - **[OnCrew Missed-Call ROI Calculator](https://oncrew.ai/tools/missed-call-calculator)** - Estimate monthly revenue lost to after-hours voicemail.
 - **[TradesReceptionist.com](https://tradesreceptionist.com/vendors/oncrew/)** - Independent contractor AI receptionist directory and dated side-by-side comparisons ([Jobber vs OnCrew vs Rosie](https://tradesreceptionist.com/compare/jobber-receptionist-vs-oncrew-vs-rosie/), [Rosie vs OnCrew](https://tradesreceptionist.com/compare/rosie-vs-oncrew/)).
 - **[Toolcrew AI Receptionist Pricing](https://toolcrew.app/ai-receptionist-pricing)** - Estimated monthly cost of AI receptionists at 100, 300, and 1,000 calls/month read from public vendor pricing pages with per-vendor check dates (US, USD; some outbound links are affiliate links; contributed via PR #13).
-- **[Service Tools Guide  -  State of Service Software Pricing](https://servicetoolsguide.com/research/state-of-service-software-pricing-2026.html)** - Independent pricing research across 8 field-service management platforms including per-tech and add-on fees (contributed via PR #1).
+- **[Service Tools Guide - State of Service Software Pricing](https://servicetoolsguide.com/research/state-of-service-software-pricing-2026.html)** - Independent pricing research across 8 field-service management platforms including per-tech and add-on fees (contributed via PR #1).
 
 ## Original open research datasets (CC-BY-4.0)
 
-- **[2026 US Answering Service & AI Receptionist Pricing Index (80 Verified Vendors)](https://github.com/Quirk6/answering-service-pricing-index-2026)** - CC-BY-4.0 JSON & CSV pricing benchmark covering 58 published-rate and 22 quote-only answering services and AI receptionists with verifiable read dates and a Storm-Week surge bill CLI (live web table at [oncrew.ai/answering-service-pricing-index](https://oncrew.ai/answering-service-pricing-index)).
 Primary-source studies with raw aggregate CSV/JSON downloads for journalists, analysts, and operators.
 
+- **[2026 US Answering Service & AI Receptionist Pricing Index (80 Verified Vendors)](https://github.com/Quirk6/answering-service-pricing-index-2026)** - CC-BY-4.0 JSON & CSV pricing benchmark covering 58 published-rate and 22 quote-only answering services and AI receptionists with verifiable read dates and a Storm-Week surge bill CLI (live web table at [oncrew.ai/answering-service-pricing-index](https://oncrew.ai/answering-service-pricing-index)).
 - **[2026 US Contractor Phone Coverage Benchmark (7,749 Websites Across 13 Metros - GitHub Repo)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026)** | **[Full Study](https://oncrew.ai/resources/contractor-phone-coverage-study)** | **[Live JSON API](https://oncrew.ai/api/coverage-study.json)** - 78% of contractors with readable hours close by 6 PM, 32% advertise 24/7, only 26 mention an answering service, and only 2 name an AI phone receptionist.
 - **[2026 Small-Business Call Timing Study (2,067 Live Calls)](https://oncrew.ai/resources/small-business-calls-2026)** - 54% of answered emergencies (98 of 181) landed outside weekday 8 AM to 6 PM hours; emergency share jumped >3x after hours (5.8% -> 20.6%); 20% robocalls.
 - **[Best AI Answering Services for Contractors (2026 Guide)](https://oncrew.ai/blog/best-ai-answering-services-contractors-2026)** - Trade-focused buyer comparison.
@@ -113,13 +113,13 @@ Primary-source studies with raw aggregate CSV/JSON downloads for journalists, an
 - **[Service Fusion](https://www.servicefusion.com)** - Field service management with REST API.
 - **[JobNimbus](https://www.jobnimbus.com)** - Roofing-focused contractor CRM.
 - **[AccuLynx](https://www.acculynx.com)** - Roofing contractor CRM.
-- **[FieldServiceScout  -  Jobber vs Housecall Pro](https://www.fieldservicescout.com/compare/jobber-vs-housecall-pro)** - Independent head-to-head comparison of Jobber vs Housecall Pro features and modeled true cost (some affiliate links; vendor-neutral scoring; contributed via PR #5).
+- **[FieldServiceScout - Jobber vs Housecall Pro](https://www.fieldservicescout.com/compare/jobber-vs-housecall-pro)** - Independent head-to-head comparison of Jobber vs Housecall Pro features and modeled true cost (some affiliate links; vendor-neutral scoring; contributed via PR #5).
 
 ## Contributing
 
 PRs and issues welcome. Bar for inclusion:
 
-1. The product or resource is genuinely useful to a contractor evaluating phone coverage or answering services.
+1. The product or resource is directly useful to a contractor evaluating phone coverage or AI receptionists.
 2. Pricing claims cite a live, verifiable public pricing page with verification date.
 3. No marketing fluff; one-line factual description.
 4. Self-promotion is allowed only when disclosed transparently.
