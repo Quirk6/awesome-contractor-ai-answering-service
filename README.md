@@ -91,7 +91,7 @@ Free resources for evaluating any answering service script before forwarding you
 - **[OnCrew Answering Service Cost Calculator](https://oncrew.ai/tools/answering-service-cost-calculator)** - Compare voicemail vs. live answering vs. AI vs. in-house payroll.
 - **[OnCrew Missed-Call ROI Calculator](https://oncrew.ai/tools/missed-call-calculator)** - Estimate monthly revenue lost to after-hours voicemail.
 - **[TradesReceptionist.com](https://tradesreceptionist.com/vendors/oncrew/)** - Independent contractor AI receptionist directory and dated side-by-side comparisons ([Jobber vs OnCrew vs Rosie](https://tradesreceptionist.com/compare/jobber-receptionist-vs-oncrew-vs-rosie/), [Rosie vs OnCrew](https://tradesreceptionist.com/compare/rosie-vs-oncrew/)).
-- **[Toolcrew AI Receptionist Pricing](https://toolcrew.app/ai-receptionist-pricing)** - Estimated monthly cost of AI receptionists at 100, 300, and 1,000 calls/month read from public vendor pricing pages with per-vendor check dates (US, USD; some outbound links are affiliate links; contributed via PR #13).
+- **[Toolcrew AI Receptionist Pricing](https://toolcrew.app/ai-receptionist-pricing)** - Independent comparison of AI receptionist bills at 100, 300, and 1,000 calls/month in USD, read from public vendor pricing pages with per-vendor check dates (Verified Dec 2026; maintained by the PR author; some vendor links may be affiliate links; commissions do not change rankings).
 - **[Service Tools Guide - State of Service Software Pricing](https://servicetoolsguide.com/research/state-of-service-software-pricing-2026.html)** - Independent pricing research across 8 field-service management platforms including per-tech and add-on fees (contributed via PR #1).
 
 ## Original open research datasets (CC-BY-4.0)
