@@ -70,6 +70,7 @@ Live operators following a custom script. Typically billed per minute or per cal
 
 When a call goes unanswered, these tools send an automatic SMS reply rather than answering the voice call live.
 
+- **[Inducive](https://inducive.ai/lead-response/)** - Done-for-you missed-call text-back and follow-up for trades (HVAC, plumbing, roofing, electrical) that qualifies the lead and books the job. $1,500 setup + $299/mo, retainer deferred until a real lead is answered in under 5 minutes.
 - **[LeadTruffle](https://www.leadtruffle.co)** - Missed-call text-back and AI SMS lead qualification for contractors.
 - **[Numa](https://www.numa.com)** - AI business texting for missed calls.
 
